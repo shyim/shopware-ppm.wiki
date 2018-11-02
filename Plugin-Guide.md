@@ -2,7 +2,7 @@
 
 Don't
 * use exit or die in Plugin
-* use echo something in Controller, append it to Response body
+* use echo in Controller, append it to Response body
 * place states in class properties.
 
 
