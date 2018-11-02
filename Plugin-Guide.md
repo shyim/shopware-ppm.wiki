@@ -1,4 +1,4 @@
-Plugin Guidelines to work correctly with PHP-PM.
+# Plugin Guidelines to work correctly with PHP-PM.
 
 Don't
 * use exit or die in Plugin
